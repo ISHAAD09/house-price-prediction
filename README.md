@@ -24,8 +24,8 @@ It uses **Linear Regression** to learn patterns from historical housing data and
 
 1. Clone this repository or copy the project files into a folder:
    ```bash
-   git clone <your-repo-url>
-   cd Bslab1
+   git clone <https://github.com/ISHAAD09/house-price-prediction>
+   cd house-price-prediction
 
 2. Install required dependencies:
 pip install -r requirements.txt
